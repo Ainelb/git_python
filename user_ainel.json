@@ -1,0 +1,16 @@
+{
+    "name": "Ainel",
+    "age": "29",
+    "country": "Kazakhstan",
+    "skills": [
+        "Facebook Ads",
+        "Google Ads",
+        "TikTok Ads",
+        "Yandex Ads"
+    ],
+    "languages": [
+        "Russian",
+        "English",
+        "Kazakh"
+    ]
+}
